@@ -1,0 +1,48 @@
+* {
+    font-family: monospace;
+    font-size: 12px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: #282A2E;
+    color: #C5C8C6;
+    border-radius: 6px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 0);
+}
+
+#workspaces button {
+    padding: 0 8px;
+    color: #707880;
+    background: transparent;
+}
+
+#workspaces button.active {
+    color: #81A2BE;
+    border-bottom: 2px solid #81A2BE;
+}
+
+#workspaces button:hover {
+    background: #373B41;
+}
+
+#battery, #clock, #cpu, #memory, #pulseaudio, #network {
+    padding: 0 10px;
+    margin: 0 4px;
+    background: #373B41;
+    border-radius: 4px;
+}
+
+#battery.warning {
+    color: #F0C674;
+}
+
+#battery.critical {
+    color: #A54242;
+}
+
+#pulseaudio.muted {
+    color: #A54242;
+}

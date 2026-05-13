@@ -1,0 +1,37 @@
+add_newline = true
+
+format = """
+$username$hostname$git_branch
+$directory$character
+"""
+
+[directory]
+style = "bold blue"
+truncation_length = 3
+format = "[$path]($style) "
+truncate_to_repo = false
+
+[git_branch]
+style = "bold yellow"
+format = " [$symbol$branch]($style)"
+
+[character]
+success_symbol = "[OK ](bold green)[>](bold green)"
+error_symbol = "[EE ](bold red)[>](bold green)"
+
+[c]
+disabled = true
+
+[java]
+disabled = true
+
+[username]
+show_always = true
+format = "[$user]($style)[@](bold)"
+style_user = "bold yellow"
+style_root = "bold yellow"
+
+[hostname]
+ssh_only = false
+style = "bold cyan"
+format = "[$hostname]($style)"
